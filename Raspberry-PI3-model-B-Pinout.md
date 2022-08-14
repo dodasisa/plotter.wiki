@@ -1,0 +1,1 @@
+![PI3B pinout](https://github.com/dodasisa/plotter/blob/main/documents/raspberrypi3b_pinout.png)

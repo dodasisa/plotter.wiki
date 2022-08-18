@@ -11,7 +11,7 @@ The full process of drawing a portrait is
 6. Compare the result with the original photo and, eventually, go back to step 3
 
 ## Physical components and interfaces
-- The brain and main component is ***Raspberry Pi 3 Model B Rev 1.2*** 
+- The brain and main component is ***Raspberry Pi 3 Model B Rev 1.2*** [See pinout](https://github.com/dodasisa/plotter/wiki/Raspberry-PI3-model-B-Pinout)
 - The eyes use the Raspberry PI Camera v2.1 connected to the CSI interface
 - The leds, command buttons and the neck servo are connected to the raspberry pins
 - All the other servos are connected to other microcontrollers, using by I2C interface

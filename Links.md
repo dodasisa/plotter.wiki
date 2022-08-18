@@ -1,1 +1,2 @@
-[CodeFactor](https://www.codefactor.io/repository/github/dodasisa/plotter/overview/main)
+* [CodeFactor](https://www.codefactor.io/repository/github/dodasisa/plotter/overview/main) to control the code quality
+* [A-Star 32U4 Micro - Pololu](https://www.pololu.com/product/3101) with info about the A-Star 32U4 board

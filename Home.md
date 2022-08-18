@@ -15,11 +15,11 @@ The full process of drawing a portrait is
 - The eyes use the Raspberry PI Camera v2.1 connected to the CSI interface
 - The leds, command buttons and the neck servo are connected to the raspberry pins
 - All the other servos are connected to other microcontrollers, using by I2C interface
-- Two leds
-- Two resistors
-- The servos
-- Two buttons
-- Three microcontrollers
+- Two leds. First red, ON when the robot is ready and waiting, second green, ON when the robot is working: looking or drawing
+- Two resistors. One by led
+- One servo to raise the neck
+- Two buttons, One to finish waiting and stop, the other to finish waiting and start working.
+- Three microcontrollers. One by arm servo
 - Two separate power sources (The first for the microcontrollers, the second for the servos)
 
 ## Libraries and tools

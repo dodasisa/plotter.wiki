@@ -1,0 +1,1 @@
+![Schema](https://github.com/dodasisa/ideas-factory/blob/main/WiringSchema.png)
